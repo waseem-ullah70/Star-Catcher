@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Catcher | Cosmic Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-shell">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <div>
+                    <h1>STAR CATCHER</h1>
+                    <span>COSMIC ARCADE</span>
+                </div>
+            </div>
+
+            <div class="live-status">
+                <span class="status-dot"></span>
+                ARCADE READY
+            </div>
+        </header>
+
+        <main>
+            <section class="intro">
+                <div>
+                    <span class="eyebrow">✦ YOUR HAND. YOUR UNIVERSE.</span>
+                    <h2>Catch the stars.<br><span>Own the galaxy.</span></h2>
+                    <p>Move your hand to collect stars. Avoid the cosmic rocks. How high can you score?</p>
+                </div>
+                <div class="hero-symbol">✧</div>
+            </section>
+
+            <section class="dashboard">
+                <div class="stat-card">
+                    <span>SCORE</span>
+                    <strong id="score">0000</strong>
+                </div>
+                <div class="stat-card">
+                    <span>BEST SCORE</span>
+                    <strong id="best">0000</strong>
+                </div>
+                <div class="stat-card">
+                    <span>LEVEL</span>
+                    <strong id="level">01</strong>
+                </div>
+                <div class="stat-card">
+                    <span>LIVES</span>
+                    <strong id="lives">♥ ♥ ♥</strong>
+                </div>
+            </section>
+
+            <section class="game-panel">
+                <div class="game-heading">
+                    <div>
+                        <span class="eyebrow">THE PLAYING FIELD</span>
+                        <h3>Cosmic Zone</h3>
+                    </div>
+                    <div class="control-label" id="controlLabel">
+                        <span class="status-dot"></span>
+                        MOUSE MODE
+                    </div>
+                </div>
+
+                <div class="canvas-wrap">
+                    <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+                    <div class="overlay" id="overlay">
+                        <div class="overlay-content">
+                            <div class="big-star">✦</div>
+                            <span class="eyebrow">WELCOME, SPACE EXPLORER</span>
+                            <h2 id="overlayTitle">Ready for launch?</h2>
+                            <p id="overlayText">Catch golden stars and dodge dangerous rocks. Your cosmic adventure starts here.</p>
+                            <button id="startBtn">START GAME <span>→</span></button>
+                            <small id="overlayHint">Move your mouse to control the catcher</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-footer">
+                    <span>✦ COLLECT STARS <b>+10 POINTS</b></span>
+                    <span>● AVOID ROCKS <b>−1 LIFE</b></span>
+                    <button id="pauseBtn" disabled>Ⅱ PAUSE</button>
+                </div>
+            </section>
+
+            <section class="bottom-info">
+                <div class="info-icon">✋</div>
+                <div>
+                    <strong>Gesture-controlled gaming</strong>
+                    <p>We're preparing your webcam hand controls. For now, move your mouse to play.</p>
+                </div>
+                <div class="coming-soon">HAND MODE · COMING NEXT</div>
+            </section>
+        </main>
+
+        <footer>
+            STAR CATCHER <span>·</span> BUILT FOR THE LOVE OF PLAYING
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
